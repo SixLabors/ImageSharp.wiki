@@ -20,6 +20,14 @@ This is a collection of useful tools and links to help contributors getting star
 - [Unofficial TIFF FAQ](http://www.awaresystems.be/imaging/tiff/faq.html)
 - [CCITT T.4 Compression](https://www.itu.int/rec/T-REC-T.4-198811-S/_page.print)
 - [CCITT T.6 Compression](https://www.itu.int/rec/T-REC-T.6/en)
+
+## TGA Format
+
+Some useful links for documentation about the TGA format
+
+- [Fileformat.info](https://www.fileformat.info/format/tga/egff.htm)
+- [Tga Specification](http://www.dca.fee.unicamp.br/~martino/disciplinas/ea978/tgaffs.pdf)
+
 ## Bitmap Format
 
 #### Some useful links for documentation about the bitmap format
