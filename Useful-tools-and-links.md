@@ -16,6 +16,22 @@ Useful testimages for reference:
 - [Google PNGTestSuite.wiki](https://code.google.com/archive/p/imagetestsuite/wikis/PNGTestSuite.wiki)
 - [pngsuite](http://www.schaik.com/pngsuite/)
 
+## Gif Format
+
+Useful tools:
+
+- [gifiddle](https://github.com/ata4/gifiddle) is a GIF viewer based on JavaScript and HTML5 that runs entirely in a browser, for detailed information and various rendering modes for analysis and optimization.
+
+Some useful links for documentation of the GIF format
+
+- [Gif Specification](https://www.w3.org/Graphics/GIF/spec-gif87.txt)
+- [Gif Animations Basis](https://www.imagemagick.org/Usage/anim_basics/)
+- [What is a Gif](http://www.matthewflickinger.com/lab/whatsinagif/bits_and_bytes.asp#trailer_block)
+- [Netscape Looping Application Extension (GIF Unofficial Specification)](http://www.vurdalakov.net/misc/gif/netscape-looping-application-extension)
+
+A useful set of gif test images
+- [pygif](https://github.com/robert-ancell/pygif/tree/master/test-suite)
+
 ## Tiff Format
 
 [LibTiff](http://www.simplesystems.org/libtiff/) is considered the reference implementation.
