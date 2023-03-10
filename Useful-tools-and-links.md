@@ -1,5 +1,10 @@
 This is a collection of useful tools and links to help contributors getting started.
 
+## Useful tools:
+
+- [imagemagick](https://imagemagick.org/index.php) command line tool for converting between image formats or compressing images with different compressions. Useful for creating test images for unit tests.
+- [https://sharplab.io](https://sharplab.io) is a .NET code playground that shows intermediate steps and results of code compilation. Useful for seeing what IL code will be generated.
+
 ## PNG Format
 
 [LibPng](https://github.com/glennrp/libpng.git) is considered the reference implementation.
