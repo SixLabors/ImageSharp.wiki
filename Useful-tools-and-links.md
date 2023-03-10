@@ -37,6 +37,22 @@ Some useful links for documentation of the GIF format
 A useful set of gif test images
 - [pygif](https://github.com/robert-ancell/pygif/tree/master/test-suite)
 
+## Webp format
+
+[libwebp](https://chromium.googlesource.com/webm/libwebp) is considered the reference implementation. It comes with some useful tools:
+
+- webpinfo: Shows if a webp image is encoded correctly.
+- dwebp: decodes a webp image.
+- cwebp: encoed a image to webp format.
+
+Some useful links for documentation of the GIF format
+
+- [Lossy webp specification](https://www.rfc-editor.org/rfc/rfc6386)
+- [Lossless webp specification](https://developers.google.com/speed/webp/docs/webp_lossless_bitstream_specification)
+
+webp test data:
+- [libwebp-test-data](https://chromium.googlesource.com/webm/libwebp-test-data)
+
 ## Tiff Format
 
 [LibTiff](http://www.simplesystems.org/libtiff/) is considered the reference implementation.
