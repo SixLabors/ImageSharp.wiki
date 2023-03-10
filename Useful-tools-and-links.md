@@ -41,3 +41,12 @@ Some useful links for documentation about the TGA format
 
 - [bmpsuite](http://entropymine.com/jason/bmpsuite/bmpsuite/html/bmpsuite.html)
 - [eclecticgeek](http://eclecticgeek.com/dompdf/core_tests/image_bmp.html)
+
+## Image Metadata
+
+- [Exif Overview](https://www.media.mit.edu/pia/Research/deepview/exif.html)
+- [EXIF 2.3 Specification](http://www.cipa.jp/std/documents/e/DC-008-2012_E.pdf)
+- [Adobe XMP Pages](http://www.adobe.com/products/xmp.html)
+- [Adobe XMP Developer Center](http://www.adobe.com/devnet/xmp.html)
+- [IPTC Introduction](https://www.iptc.org/std/photometadata/documentation/userguide/)
+- [Metadata structure JPEG](https://metacpan.org/pod/Image::MetaData::JPEG::Structures)
