@@ -45,13 +45,23 @@ A useful set of gif test images
 - dwebp: decodes a webp image.
 - cwebp: encoed a image to webp format.
 
-Some useful links for documentation of the GIF format
+Some useful links for documentation of the webp format
 
+- [webp introduction](https://developers.google.com/speed/webp)
 - [Lossy webp specification](https://www.rfc-editor.org/rfc/rfc6386)
 - [Lossless webp specification](https://developers.google.com/speed/webp/docs/webp_lossless_bitstream_specification)
 
 webp test data:
 - [libwebp-test-data](https://chromium.googlesource.com/webm/libwebp-test-data)
+
+## Jpeg Format
+
+[libjpeg](https://github.com/thorfdbg/libjpeg.git) is considered to be the reference implementation.
+
+- [Overview JPEG Specification](https://jpeg.org/jpeg/index.html)
+- [Jpeg spec, Part 1](https://www.w3.org/Graphics/JPEG/itu-t81.pdf)
+- [Metadata in JPEG 1](https://dev.exiv2.org/projects/exiv2/wiki/The_Metadata_in_JPEG_files)
+- [Metadata structure JPEG 2](https://metacpan.org/pod/Image::MetaData::JPEG::Structures)
 
 ## Tiff Format
 
