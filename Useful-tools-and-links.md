@@ -1,5 +1,21 @@
 This is a collection of useful tools and links to help contributors getting started.
 
+## PNG Format
+
+[LibPng](https://github.com/glennrp/libpng.git) is considered the reference implementation.
+
+Some useful links for documentation of the PNG format
+
+- [PNG spec Overview](http://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html)
+- [PNG spec](https://www.w3.org/TR/2003/REC-PNG-20031110/)
+- [Extensions to the PNG 1.2 Specification, Version 1.5.0](https://ftp-osl.osuosl.org/pub/libpng/documents/pngext-1.5.0.html)
+- [Png Tags](https://exiftool.org/TagNames/PNG.html#TextualData)
+
+Useful testimages for reference: 
+
+- [Google PNGTestSuite.wiki](https://code.google.com/archive/p/imagetestsuite/wikis/PNGTestSuite.wiki)
+- [pngsuite](http://www.schaik.com/pngsuite/)
+
 ## Tiff Format
 
 [LibTiff](http://www.simplesystems.org/libtiff/) is considered the reference implementation.
