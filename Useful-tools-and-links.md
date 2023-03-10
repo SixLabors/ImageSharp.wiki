@@ -3,6 +3,10 @@ This is a collection of useful tools and links to help contributors getting star
 ## Tiff Format
 
 [LibTiff](http://www.simplesystems.org/libtiff/) is considered the reference implementation.
+- tiffinfo: Allow to check, if a tiff file was encoded correctly.
+- tiffcp: Copy, convert, or combine TIFF files.
+- tiffcmp: Compare the tags and data in two TIFF files.
+- tiffdump: Display directory information from TIFF files.
 
 #### Some useful links for documentation about the TIFF format
 
