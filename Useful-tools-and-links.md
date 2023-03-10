@@ -1,5 +1,20 @@
 This is a collection of useful tools and links to help contributors getting started.
 
+## Tiff Format
+
+#### Some useful links for documentation about the TIFF format
+
+- [TIFF 6.0 Specification](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf)
+- [TIFF Supplement 1](http://partners.adobe.com/public/developer/en/tiff/TIFFPM6.pdf)
+- [TIFF Supplement 2](http://partners.adobe.com/public/developer/en/tiff/TIFFphotoshop.pdf)
+- [TIFF Supplement 3](http://chriscox.org/TIFFTN3d1.pdf)
+- [TIFF-F/FX Extension (RFC2301)](http://www.ietf.org/rfc/rfc2301.txt)
+- [TIFF/EP Extension (Wikipedia)](https://en.wikipedia.org/wiki/TIFF/EP)
+- [Adobe TIFF Pages](http://partners.adobe.com/public/developer/tiff/index.html)
+- [Unofficial TIFF FAQ](http://www.awaresystems.be/imaging/tiff/faq.html)
+- [CCITT T.4 Compression](https://www.itu.int/rec/T-REC-T.4-198811-S/_page.print)
+- [CCITT T.6 Compression](https://www.itu.int/rec/T-REC-T.6/en)
+
 ## Bitmap Format
 
 #### Some useful links for documentation about the bitmap format
